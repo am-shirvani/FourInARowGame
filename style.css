@@ -1,0 +1,110 @@
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	text-align: center;
+	height: 100vh;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: center;
+	overflow: hidden;
+}
+
+.container {
+	padding-top: 8px;
+	max-width: 420px;
+	width: 100%;
+}
+
+h1 {
+	font-size: 22px;
+	margin: 30px 0 8px 0;
+}
+
+button {
+	margin-top: 8px;
+	padding: 8px 16px;
+	font-size: 15px;
+	cursor: pointer;
+}
+
+.hidden {
+	display: none;
+}
+
+#mode-selection,
+#color-selection,
+#game-board,
+#stats {
+	margin-top: 8px;
+}
+
+#game-board>* {
+	margin-top: 8px;
+}
+
+#turn,
+#timer,
+#winner {
+	font-size: 15px;
+}
+
+#winner {
+	font-weight: bold;
+	margin-top: 4px;
+}
+
+#reset {
+	margin-top: 6px;
+}
+
+.board {
+	display: grid;
+	grid-template-columns: repeat(7, 38px);
+	grid-gap: 3px;
+	justify-content: center;
+	margin-top: 5px;
+}
+
+.cell {
+	width: 38px;
+	height: 38px;
+	border-radius: 50%;
+	background-color: #f1f1f1;
+	cursor: pointer;
+}
+
+.cell.blue {
+	background-color: #1E90FF;
+}
+
+.cell.red {
+	background-color: #FF6347;
+}
+
+.cell.win {
+	box-shadow: 0 0 6px 2px gold;
+	border: 2px solid #FFD700;
+}
+
+#stats {
+	margin-top: 6px;
+}
+
+#stats h2 {
+	font-size: 17px;
+	margin-bottom: 4px;
+}
+
+#stats table {
+	margin: 0 auto;
+	border-collapse: collapse;
+	font-size: 14px;
+}
+
+#stats th,
+#stats td {
+	border: 1px solid #ccc;
+	padding: 5px 10px;
+	min-width: 68px;
+}

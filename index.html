@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Four In A Row Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Four In A Row Game</h1>
+
+    <div id="mode-selection">
+      <button id="btn-single">Single-player</button>
+      <button id="btn-two">Two-player</button>
+    </div>
+
+    <div id="color-selection" class="hidden">
+      <p>Which color do you want to play with?</p>
+      <button id="choose-blue">Blue</button>
+      <button id="choose-red">Red</button>
+    </div>
+
+    <div id="game-board" class="hidden">
+      <div id="turn"></div>
+      <div id="board" class="board"></div>
+      <div id="timer">Time: <span id="time"></span></div>
+      <div id="winner"></div>
+      <button id="reset" class="hidden">Reset</button>
+    </div>
+
+    <div id="stats">
+      <h2>Game Information</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Color</th>
+            <th>Score</th>
+            <th>Best Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Blue</td>
+            <td id="score-blue">0</td>
+            <td id="best-blue">--:--</td>
+          </tr>
+          <tr>
+            <td>Red</td>
+            <td id="score-red">0</td>
+            <td id="best-red">--:--</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
